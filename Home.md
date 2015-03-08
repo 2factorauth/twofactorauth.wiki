@@ -5,4 +5,4 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 
 ***
 
-FAQ
+[FAQ](https://github.com/jdavis/twofactorauth/wiki/FAQ)
