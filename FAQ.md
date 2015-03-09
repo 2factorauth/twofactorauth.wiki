@@ -4,3 +4,5 @@
 
 
 [Categories](https://github.com/jdavis/twofactorauth/wiki/FAQ_Categories)
+
+[My Pull Request was merged but it's not showing up on the site](https://github.com/jdavis/twofactorauth/wiki/FAQ_Merge)
