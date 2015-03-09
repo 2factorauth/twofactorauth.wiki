@@ -1,6 +1,6 @@
 ## My Pull Request was merged but it's not showing up on the site
 
-This is the different steps for sites added to our list:
+These are the different steps for sites added to our list:
 
 1. PR is made
 2. Questions are asked by the collaborators. Often about the relevance of the site or errors in your commits.
