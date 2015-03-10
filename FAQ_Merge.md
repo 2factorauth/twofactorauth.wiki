@@ -9,4 +9,4 @@ These are the different steps for sites added to our list:
 5. @Joshd looks at all recent commits and verifies that everything looks good before he updates the site.
 6. Your site is added! :smiley: 
 
-_Twofactorauth is run by volunteers who do this in their spear time. Please have patience with this process._
+_Twofactorauth is run by volunteers who do this in their spare time. Please have patience with this process._
