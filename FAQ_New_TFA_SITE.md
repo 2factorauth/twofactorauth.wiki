@@ -4,7 +4,7 @@ Great! Here's a guide on how to do that.
 
 1. First, fork this project and clone your fork to your computer.
 2. Decide the category for the site. If nothing fits, choose `other`.
-3. Go to _data/\<category>.yml and add add your site like this:
+3. Go to `_data/<category>.yml` and add add your site like this:
 ```
 websites:
 [...]
