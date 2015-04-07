@@ -20,9 +20,8 @@ websites:
 
 [...]
 ```
-If you're unsure what categories to use, read [Categories](#categories)
-
-\4. Now choose an appropriate logo for the site.
+If you're unsure what categories to use, read [Categories](#categories)  
+4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a bigger image.  
 When you're done then put the image in `_img/<category>/` under `<site name>.png`. Make sure it's the same name as defined in the .yml earlier!
 
