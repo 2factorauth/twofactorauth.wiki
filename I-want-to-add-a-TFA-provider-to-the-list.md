@@ -9,10 +9,10 @@ Does your service do that? Okay, let's go ahead then and make a PR!
 1. You'll need a logo.
 Logos must use the PNG format and be EXACTLY 32x32 pixels.
 If your logo isn't 32x32 pixels then we recommend you find one that's bigger and shrink it rather than resizing a smaller logo.
-<br>
+<br><br>
 Is your logo bigger than 2KB?
 Then you probably need to compress it. You can use (for example) [tinypng](https://tinypng.com/) to compress your image.
-<br>
+<br><br>
 When you're done, save the logo somewhere, we'll need it for later.<br><br>
 2. Let's write the code!
 We use YAML files for storing all sites and providers. 
