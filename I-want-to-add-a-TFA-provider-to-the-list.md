@@ -17,8 +17,8 @@ When you're done, save the logo somewhere, we'll need it for later.<br><br>
 2. Let's write the code!
 We use YAML files for storing all sites and providers. 
 When you add a provider you need to go to `_data/providers.yml` and find the right spot in the file for your service since all providers should be stored alphabetically.
-<br>
-Now be really careful when editing the .yml file!  
+<br><br>
+**Now be really careful when editing the .yml file!**  
 The YAML format is sensitive to extra spaces and tabs so try to be as precise as possible.  
 We recommend that you look at the other providers stored there to find out how many spaces you should use on each line.
 <br><br>
@@ -37,7 +37,13 @@ providers:
 
 ```
 <br>
+All done? Okay then copy everything in the .yml file and paste it on [this yaml parser](http://www.yamllint.com/).
+<br>
+If you get `Valid YAML!` then go ahead to 3.  
+If you get a syntax error then try to correct yourself or get someone to help you
+<br><br>
 3. Let's add the logo!
 Remember that we added `img: ` to the .yml file earlier? Well now we need to add that image!  
-Go to `img/providers` and place your logo that you saved earlier. Make sure it has the same name as you specified when you added the `img: ` line.  
+Go to `img/providers` and place your logo that you saved earlier.  
+Make sure it has the same name as you specified when you added the `img: ` line.  
 
