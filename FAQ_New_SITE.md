@@ -20,7 +20,7 @@ websites:
 ```
 If you're unsure what categories to use, read [Categories](#categories)
 
-If the site supports HTTPS, be sure to use is in their URL, not just HTTP.
+If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
 
 If the site currently doesn't support but they are actively working on implementing TFA then add a `status` link as shown above.  
 It could look like this: `status: https://twitter.com/userify/status/574247002482978816`
