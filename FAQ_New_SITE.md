@@ -27,6 +27,7 @@ It could look like this: `status: https://twitter.com/userify/status/57424700248
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a bigger image.  
+Make sure it is in PNG format and run it through an optimizer like [TinyPNG](https://tinypng.com/).  
 When you're done then put the image in `_img/<category>/` under `<site name>.png`. Make sure it's the same name as defined in the .yml earlier!
 
 5. Use a git client to upload your changes to your fork.
