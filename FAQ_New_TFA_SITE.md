@@ -22,8 +22,9 @@ websites:
 ```
 If you're unsure what categories to use, read [Categories](#categories)<br><br>
 4. Now choose an appropriate logo for the site.
-Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a bigger image.  
-When you're done then put the image in `_img/<category>/` under `<site name>.png`. Make sure it's the same name as defined in the .yml earlier!<br><br>
+Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a bigger image.<br>
+Make sure it is in PNG format and run it through an optimizer like [TinyPNG](https://tinypng.com/).<br>
+When you're done, put the image in `_img/<category>/` under `<site name>.png`. Make sure it's the same name as defined in the .yml earlier!<br><br>
 5. Use a git client to upload your changes to your fork.
 For Windows we recommend [GitHub for Windows](https://windows.github.com/) and for Mac we recommend [GitHub for Mac](https://mac.github.com/). If you're using Linux (Deblian/Ubuntu) then look at [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04).
 <br><br>
