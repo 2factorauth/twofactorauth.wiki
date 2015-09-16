@@ -9,7 +9,6 @@ These are the different steps for sites added to our list:
 5. [@jdavis](https://github.com/jdavis) looks at all recent commits and verifies that everything looks good before he merges to the `gh-pages` branch, which updates the site.
 6. Your site is added! :smiley: 
 
-The list of changes awaiting deployment can be seen using:
-https://github.com/jdavis/twofactorauth/compare/gh-pages...master
+The list of changes awaiting deployment can be seen [here](https://github.com/jdavis/twofactorauth/compare/gh-pages...master).
 
 _Twofactorauth is run by volunteers who do this in their spare time. Please have patience with this process._
