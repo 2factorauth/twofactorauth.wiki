@@ -21,7 +21,9 @@ Great! Here's a guide on how to do that.
     
     [...]
     ```
-    If you're unsure which categories to use, read [[our FAQ on categories|FAQ_Categories]].
+    - If you're unsure which categories to use, read [[our FAQ on categories|FAQ_Categories]].
+    
+    - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
