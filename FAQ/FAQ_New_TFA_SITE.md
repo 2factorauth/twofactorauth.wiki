@@ -29,7 +29,7 @@ Make sure it is in PNG format and run it through an optimizer like [TinyPNG](htt
 When you're done, put the image in `_img/<category>/` under `<site name>.png`. Make sure it's the same name as defined in the .yml earlier!  
 
 5. Use a git client to upload your changes to your fork.
-For Windows we recommend [GitHub for Windows](https://windows.github.com/) and for Mac we recommend [GitHub for Mac](https://mac.github.com/). If you're using Linux (Deblian/Ubuntu) then look at [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04).
+For Windows and Mac, we recommend [GitHub for Desktop](https://desktop.github.com/). If you're using Linux (Debian/Ubuntu) then take a look at [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04).
 
 6. Everything done? Then do a Pull Request(PR)!
 Once everything looks nice it's time to request to add the site. Go to your fork on GitHub and click the little green button in your fork. It looks like this:  
