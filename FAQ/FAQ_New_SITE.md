@@ -19,7 +19,7 @@ If you think this site does then go ahead and follow these instructions:
     
     [...]
     ```
-    - If you're unsure what categories to use, read [[our FAQ on categories|FAQ_Categories]].
+    - If you're unsure which categories to use, read [[our FAQ on categories|FAQ_Categories]].
     
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
     
