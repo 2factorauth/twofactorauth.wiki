@@ -21,7 +21,7 @@ Great! Here's a guide on how to do that.
     
     [...]
     ```
-    If you're unsure what categories to use, read [Categories](#categories)  
+    If you're unsure what categories to use, read [[Categories|FAQ_Categories]]  
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
