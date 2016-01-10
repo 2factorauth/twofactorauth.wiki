@@ -21,7 +21,7 @@ Great! Here's a guide on how to do that.
     
     [...]
     ```
-    If you're unsure what categories to use, read [[Categories|FAQ_Categories]]  
+    If you're unsure which categories to use, read [[our FAQ on categories|FAQ_Categories]].
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
@@ -31,6 +31,6 @@ When you're done, put the image in `_img/<category>/` under `<site name>.png`. M
 5. Use a git client to upload your changes to your fork.
 For Windows and Mac, we recommend [GitHub for Desktop](https://desktop.github.com/). If you're using Linux (Debian/Ubuntu) then take a look at [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04).
 
-6. Everything done? Then do a Pull Request(PR)!
+6. Everything done? Then make a Pull Request(PR)!
 Once everything looks nice it's time to request to add the site. Go to your fork on GitHub and click the little green button in your fork. It looks like this:  
  ![PR button](https://i.imgur.com/kfc3o0M.png).
