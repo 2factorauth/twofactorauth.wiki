@@ -1,5 +1,7 @@
 Welcome to the twofactorauth wiki!
 
+Adding a website to [twofactorauth.org](https://twofactorauth.org) is easy! All you need to do is edit a few lines of text and create a [pull request](https://help.github.com/articles/creating-a-pull-request/).
+
 Here we'll answer questions about contributing to twofactorauth. We also encourage you to read the [CONTRIBUTING.md](https://github.com/jdavis/twofactorauth/blob/master/CONTRIBUTING.md) 
 
 
