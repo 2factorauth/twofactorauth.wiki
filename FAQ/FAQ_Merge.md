@@ -6,7 +6,7 @@ These are the different steps for sites added to our list:
 2. Questions are asked by the collaborators. Often about the relevance of the site or errors in your commits.
 3. 1 collaborator adds the label `looks-good` to the PR. This means that he/she requests that another collaborator verifies that everything looks good.
 4. The other collaborator merges your PR (into the `master` branch).
-5. One of the [core-team members](https://github.com/orgs/2factorauth/people) looks at all recent commits and verifies that everything looks good before he merges to the `gh-pages` branch, which updates the site.
+5. One of the [core-team members](https://github.com/orgs/2factorauth/people) looks at all recent commits and verifies that everything looks good before they merge to the `gh-pages` branch, which updates the site.
 6. Your site is added! :smiley: 
 
 The list of changes awaiting deployment can be seen [here](https://github.com/jdavis/twofactorauth/compare/gh-pages...master).
