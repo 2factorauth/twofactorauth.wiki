@@ -17,6 +17,7 @@ Here's a list of our custom labels and how we use them:
 | ![looks-good](https://i.imgur.com/ucnk0Oc.png) | Used when a contributor has looked over the PR, and it's ready for another contributor to merge. |
 | ![merge conflict](https://i.imgur.com/qKCH1hx.png) | Used when a PR isn't up-to-date with the master branch, and it must be updated before merging. |
 | ![new site](https://i.imgur.com/s1ObsB8.png) | Used when a PR contains sites to add to the repo. |
+| ![notable](https://i.imgur.com/kgrc2wF.png) | Used when an issue or PR contains information worth looking over in the future. |
 | ![pending](https://i.imgur.com/SAg6CyD.png) | Used when a PR is pending changes suggested by a contributor. |
 | ![please add/update site](https://i.imgur.com/od1sh05.png) | Used when an issue contains a request to add or update a site within the repo, and encourages someone else to make a PR.<br>(Often used when the owner of the issue doesn't know how to create a PR.) |
 | ![question](https://i.imgur.com/Nz7KFaD.png) | Used when an issue contains a question. |
