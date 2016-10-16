@@ -15,6 +15,7 @@ Great! Here's a guide on how to do that.
      - tfa: Yes
      - hardware: Yes (If hardware authentication is available)
      - sms: Yes (If SMS authentication is available)
+     - email: Yes (If electronic mail authentication is available)
      - software: Yes (If software based authentication is available)
      - phone: Yes (If phone call based authentication is available)
      - doc: <documentation link>
