@@ -15,4 +15,4 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 
 [[My Pull Request was merged but it's not showing up on the site|FAQ_Merge]]
 
-[[Issue/PR Custom Labels|FAQ_Labels]]
+[[Issue/Pull Request Custom Labels and Pull Request Review Statuses|FAQ_Labels]]
