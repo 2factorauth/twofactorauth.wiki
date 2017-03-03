@@ -15,18 +15,20 @@ Here's a list of our custom labels and how we use them:
 | Label Name | Description |
 |------------------------|---------------------------------------------|
 | [[images/label_backlog.png]] | Used when a PR is closed (usually due to inactivity), but isn't merged. Encourages someone else to make another PR, adding/updating the sites in the old one. |
-| ![bountysource](https://i.imgur.com/kDfylLH.png) | Used when an issue has a bug bounty attached for finding a solution. |
-| ![bug fix](https://i.imgur.com/Ca5tOhG.png) | Used when an issue or PR highlights a fix to a bug. |
-| ![bug](https://i.imgur.com/cjlCbKx.png) | Used when an issue or PR highlights a bug. |
-| ![duplicate](https://i.imgur.com/IxcqUkt.png) | Used when an issue or PR is a duplicate of another issue/PR. |
-| ![enhancement](https://i.imgur.com/UHumK5T.png) | Used when a PR contains enhancements to the overall design or code of the site. |
-| ![inactive](https://i.imgur.com/UYIDDeJ.png) | Used when the owner of the PR isn't responding to comments and indicates that the PR might be closed. |
-| ![international](https://i.imgur.com/vkcSB57.png) | Used when an issue or PR fits our international site support milestone. Gradually being phased-out. |
-| ![merge conflict](https://i.imgur.com/qKCH1hx.png) | Used when a PR isn't up-to-date with the master branch, and it must be updated before merging. |
-| ![new site](https://i.imgur.com/s1ObsB8.png) | Used when a PR contains sites to add to the repo. |
-| ![please add/update site](https://i.imgur.com/od1sh05.png) | Used when an issue contains a request to add or update a site within the repo, and encourages someone else to make a PR.<br>(Often used when the owner of the issue doesn't know how to create a PR.) |
-| ![question](https://i.imgur.com/Nz7KFaD.png) | Used when an issue contains a question. |
-| ![updated site](https://i.imgur.com/yvsb14v.png) | Used when a PR contains sites already added to the repo that have been updated. |
+| [[images/label_bountysource.png]] | Used when an issue has a bug bounty attached for finding a solution. |
+| [[images/label_bug-fix]] | Used when an issue or PR highlights a fix to a bug. |
+| [[images/label_bug]] | Used when an issue or PR highlights a bug. |
+| [[images/label_duplicate]]] | Used when an issue or PR is a duplicate of another issue/PR. |
+| [[images/label_enhancement]] | Used when a PR contains enhancements to the overall design or code of the site. |
+| [[images/label_inactive]] | Used when the owner of the PR isn't responding to comments and indicates that the PR might be closed. |
+| [[images/label_international]] | Used when an issue or PR fits our international site support milestone. Gradually being phased-out. |
+| [[images/label_invalid]] | Used when an issue or PR is invalid. An example of an invalid PR is when someone tries to merge `master` into `gh-pages`, rather than merging a branch on a forked repo with our `master` branch. | 
+| [[images/label_merge-conflict]] | Used when a PR isn't up-to-date with the master branch, and it must be updated before merging. |
+| [[images/label_new-section]] | Used when a PR contains sections to add to the repo. |
+| [[images/label_new-site]] | Used when a PR contains sites to add to the repo. |
+| [[images/label_please-add-update-site]] | Used when an issue contains a request to add or update a site within the repo, and encourages someone else to make a PR.<br>(Often used when the owner of the issue doesn't know how to create a PR.) |
+| [[images/label_question]] | Used when an issue contains a question. |
+| [[images/label_updated-site]] | Used when a PR contains sites already added to the repo that have been updated. |
 
 [labels]: https://help.github.com/articles/filtering-issues-and-pull-requests-by-labels/
 [reviews]: https://help.github.com/articles/about-pull-request-reviews/
