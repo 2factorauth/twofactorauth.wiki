@@ -14,7 +14,7 @@ Here's a list of our custom labels and how we use them:
 
 | Label Name | Description |
 |------------------------|---------------------------------------------|
-| ![backlog](https://i.imgur.com/pJgEf3u.png) | Used when a PR is closed (usually due to inactivity), but isn't merged. Encourages someone else to make another PR, adding/updating the sites in the old one. |
+| [[images/backlog|alt=backlog]] | Used when a PR is closed (usually due to inactivity), but isn't merged. Encourages someone else to make another PR, adding/updating the sites in the old one. |
 | ![bountysource](https://i.imgur.com/kDfylLH.png) | Used when an issue has a bug bounty attached for finding a solution. |
 | ![bug fix](https://i.imgur.com/Ca5tOhG.png) | Used when an issue or PR highlights a fix to a bug. |
 | ![bug](https://i.imgur.com/cjlCbKx.png) | Used when an issue or PR highlights a bug. |
