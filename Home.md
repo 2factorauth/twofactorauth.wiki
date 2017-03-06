@@ -1,8 +1,8 @@
 Welcome to the twofactorauth wiki!
 
-Adding a website to [twofactorauth.org](https://twofactorauth.org) is **easy**! All you need to do is edit a few lines of text and create a [pull request](https://help.github.com/articles/creating-a-pull-request/).
+Adding a website to [twofactorauth.org][website] is **easy**! All you need to do is edit a few lines of text and create a [pull request][pr].
 
-Here we'll answer questions about contributing to twofactorauth. We also encourage you to read the [CONTRIBUTING.md](https://github.com/2factorauth/twofactorauth/blob/master/CONTRIBUTING.md) 
+Here we'll answer questions about contributing to twofactorauth. We also encourage you to read the [CONTRIBUTING.md][contributing]. 
 
 
 ***
@@ -16,3 +16,7 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 [[My Pull Request was merged but it's not showing up on the site|FAQ_Merge]]
 
 [[Issue/Pull Request Custom Labels and Pull Request Review Statuses|FAQ_Labels]]
+
+[website]: https://twofactorauth.org
+[pr]: https://help.github.com/articles/creating-a-pull-request/
+[contributing]: https://github.com/2factorauth/twofactorauth/blob/master/CONTRIBUTING.md
