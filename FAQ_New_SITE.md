@@ -1,5 +1,5 @@
 ## I want to add a site that's not currently using two factor authentication to the list 
-Sites added to the list that doesn't currently support two factor authentication have to fit our [site criteria](https://github.com/jdavis/twofactorauth/blob/master/CONTRIBUTING.md#site-criteria).  
+A site added to the list that doesn't currently support two factor authentication must fit our [site criteria](https://github.com/jdavis/twofactorauth/blob/master/CONTRIBUTING.md#site-criteria).  
 If you think this site does then go ahead and follow these instructions:
 
 1. First, fork this project and clone your fork to your computer.
