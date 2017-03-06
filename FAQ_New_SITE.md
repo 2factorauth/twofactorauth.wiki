@@ -37,7 +37,7 @@ For Windows and Mac, we recommend [GitHub for Desktop][githubdesktop]. If you're
 Once everything looks nice it's time to request to add the site. Go to your fork on GitHub and click the `New pull request` button. It looks like this:
 [[images/newsite_pr.png]]
 
-[criteria]: https://github.com/jdavis/twofactorauth/blob/master/CONTRIBUTING.md#site-criteria
+[criteria]: https://github.com/2factorauth/twofactorauth/blob/master/CONTRIBUTING.md#site-criteria
 [tinypng]: https://tinypng.com/
 [githubdesktop]: https://desktop.github.com/
 [linuxtutorial]: https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04
