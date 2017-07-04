@@ -22,7 +22,7 @@ Great! Here's a guide on how to do that.
     
     [...]
     ```
-    - If you're unsure which categories to use, read [[our FAQ on categories|FAQ_Categories]].
+    - If you're unsure which categories to use, read [[our FAQ on categories|FAQ Categories]].
     
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
 
