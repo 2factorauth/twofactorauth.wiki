@@ -26,6 +26,8 @@ Great! Here's a guide on how to do that.
     
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
 
+    - For sites that support TFA, the `twitter`, `facebook` and `email_address` entries are not necessary.
+
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
 Make sure it is in PNG format and run it through an optimizer like [TinyPNG][tinypng].  
