@@ -7,15 +7,15 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 
 ***
 
-[[I want to add a site using two factor authentication to the list|FAQ_New_TFA_SITE]]
+[[I want to add a site using two factor authentication to the list|FAQ New TFA Supported Site]]
 
-[[I want to add a site that's not currently using two factor authentication to the list|FAQ_New_SITE]]
+[[I want to add a site that's not currently using two factor authentication to the list|FAQ New Site]]
 
-[[Categories|FAQ_Categories]]
+[[Categories|FAQ Categories]]
 
-[[My Pull Request was merged but it's not showing up on the site|FAQ_Merge]]
+[[My Pull Request was merged but it's not showing up on the site|FAQ Merge]]
 
-[[Issue/Pull Request Custom Labels and Pull Request Review Statuses|FAQ_Labels]]
+[[Issue/Pull Request Custom Labels and Pull Request Review Statuses|FAQ Labels]]
 
 [website]: https://twofactorauth.org
 [pr]: https://help.github.com/articles/creating-a-pull-request/
