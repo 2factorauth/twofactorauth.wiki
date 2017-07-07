@@ -7,7 +7,7 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 
 ***
 
-[[I want to add a site using two factor authentication to the list|FAQ New TFA Supported Site]]
+[[I want to add a site using two factor authentication to the list|FAQ New 2FA Supported Site]]
 
 [[I want to add a site that's not currently using two factor authentication to the list|FAQ New Site]]
 
