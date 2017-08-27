@@ -1,4 +1,4 @@
-## My Pull Request was merged but it's not showing up on the site
+## The life of a commit to twofactorauth
 
 These are the different steps for sites added to our list:
 
