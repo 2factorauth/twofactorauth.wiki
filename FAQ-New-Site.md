@@ -10,14 +10,14 @@ If you think this site does then go ahead and follow these instructions:
     ```
     websites:
     [...]
-     - name: <site name>
-     - url: <site link>
-     - twitter: <site's twitter handle> (Only if available)
-     - facebook: <site's facebook username> (Only if available)
-     - email_address: <site's support email address> (Only if available and monitored)
-     - img: <site name .png> (We'll go back to this later)
-     - tfa: No
-     - status: <status link> (Only if available)
+      - name: <site name>
+      - url: <site link>
+      - twitter: <site's twitter handle> (Only if available)
+      - facebook: <site's facebook username> (Only if available)
+      - email_address: <site's support email address> (Only if available and monitored)
+      - img: <site name .png> (We'll go back to this later)
+      - lang: <ISO 639-1 language code> (Only for non-English websites)
+      - status: <status link> (Only if available)
     
     [...]
     ```
@@ -26,6 +26,8 @@ If you think this site does then go ahead and follow these instructions:
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
     
     - If the site currently doesn't support but they are actively working on implementing 2FA then add a `status` link as shown above. It could look something like this: `status: https://twitter.com/userify/status/574247002482978816`
+    
+    - If the site is used only for non-English websites, then the language `lang` field should be lowercase [ISO 639-1] codes. It could look something like this for Spanish: `lang: es`
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a bigger image.  
@@ -43,3 +45,4 @@ Once everything looks nice it's time to request to add the site. Go to your fork
 [tinypng]: https://tinypng.com/
 [githubdesktop]: https://desktop.github.com/
 [linuxtutorial]: https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04
+[ISO 639-1]: https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
