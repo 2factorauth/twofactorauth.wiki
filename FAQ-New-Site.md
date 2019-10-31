@@ -44,5 +44,5 @@ Once everything looks nice it's time to request to add the site. Go to your fork
 [criteria]: https://github.com/2factorauth/twofactorauth/blob/master/CONTRIBUTING.md#site-criteria
 [tinypng]: https://tinypng.com/
 [githubdesktop]: https://desktop.github.com/
-[linuxtutorial]: https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04
+[linuxtutorial]: https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-16-04
 [ISO 639-1]: https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
