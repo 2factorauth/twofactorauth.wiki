@@ -9,16 +9,19 @@ Great! Here's a guide on how to do that.
     ```
     websites:
     [...]
-     - name: <site name>
-     - url: <site link>
-     - img: <site name .png> (We'll go back to this later)
-     - tfa: Yes
-     - hardware: Yes (If hardware authentication is available)
-     - sms: Yes (If SMS authentication is available)
-     - email: Yes (If electronic mail authentication is available)
-     - software: Yes (If software based authentication is available)
-     - phone: Yes (If phone call based authentication is available)
-     - doc: <documentation link>
+      - name: <site name>
+      - url: <site link>
+      - img: <site name .png> (We'll go back to this later)
+      - tfa:
+          - sms (If SMS authentication is available)
+          - email (If electronic mail authentication is available)
+          - phone (If phone call based authentication is available)
+          - software (If software based authentication is available)
+          - hardware (If hardware authentication is available)
+          - proprietary (If Software based 2FA that requires a special app to use)
+          - totp (If normal software 2FA)
+          - u2f (If u2f is supported)
+      - doc: <link to site TFA documentation>
     
     [...]
     ```
