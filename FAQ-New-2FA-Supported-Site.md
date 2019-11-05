@@ -18,8 +18,8 @@ Great! Here's a guide on how to do that.
           - phone (If phone call based authentication is available)
           - software (If software based authentication is available)
           - hardware (If hardware authentication is available)
-          - proprietary (If Software based 2FA that requires a special app to use)
-          - totp (If normal software 2FA)
+          - proprietary (If software based 2FA that requires a special app to use)
+          - totp (If RFC 6238 time-based one-time password software 2FA)
           - u2f (If u2f is supported)
       - doc: <link to site TFA documentation>
     
@@ -29,7 +29,7 @@ Great! Here's a guide on how to do that.
     
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
 
-    - For sites that support TFA, the `twitter`, `facebook` and `email_address` entries are not necessary.
+    - For sites that support TFA, the `twitter`, `facebook` and `email_address` entries must not be present.
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
@@ -39,7 +39,7 @@ When you're done, put the image in `_img/<category>/` under `<site name>.png`. M
 5. Use a git client to upload your changes to your fork.
 For Windows and Mac, we recommend [GitHub for Desktop][githubdesktop]. If you're using Linux (Debian/Ubuntu) then take a look at [this tutorial][linuxtutorial].
 
-6. Everything done? Then make a Pull Request(PR)!
+6. Everything done? Then make a Pull Request (PR)!
 Once everything looks nice it's time to request to add the site. Go to your fork on GitHub and click the `New pull request` button. It looks like this:
 [[images/newsite_pr.png]]
 
