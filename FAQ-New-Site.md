@@ -27,7 +27,7 @@ If you think this site does then go ahead and follow these instructions:
     
     - If the site currently doesn't support but they are actively working on implementing 2FA then add a `status` link as shown above. It could look something like this: `status: https://twitter.com/userify/status/574247002482978816`
     
-    - If the site is used only for non-English websites, then the language `lang` field should be lowercase [ISO 639-1] codes. It could look something like this for Spanish: `lang: es`
+    - If the site is only used for non-English websites, then the `lang` field should be lowercase [ISO 639-1] codes. This will change the language used for `twitter` and `facebook` messages only.  It would look like this for Spanish: `lang: es`
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a bigger image.  
