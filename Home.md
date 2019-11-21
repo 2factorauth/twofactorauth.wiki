@@ -11,9 +11,9 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 
 [[I want to add a site that's not currently using two factor authentication to the list|FAQ New Site]]
 
-[[Categories|FAQ Categories]]
+[[How to choose the correct type of 2FA|FAQ 2FA Types]]
 
-[[My Pull Request was merged but it's not showing up on the site|FAQ Merge]]
+[[My Pull Request was merged, but it's not showing up on the site|FAQ Merge]]
 
 [[Issue/Pull Request Custom Labels and Pull Request Review Statuses|FAQ Labels]]
 
