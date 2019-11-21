@@ -21,8 +21,6 @@ If you think this site does then go ahead and follow these instructions:
     
     [...]
     ```
-    - If you're unsure which categories to use, read [[our FAQ on categories|FAQ Categories]].
-    
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
     
     - If the site currently doesn't support but they are actively working on implementing 2FA then add a `status` link as shown above. It could look something like this: `status: https://twitter.com/userify/status/574247002482978816`
