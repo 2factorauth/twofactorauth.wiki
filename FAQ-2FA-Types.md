@@ -1,6 +1,6 @@
-## Categories
-Here are all the categories with a small description of every one of them.  
-Please keep in mind that many types of 2FA can fit into multiple categories.
+## 2FA Types
+Here are all the 2FA types with a small description of every one of them.  
+Please keep in mind that many methods of 2FA can fit into multiple types.
 ### Hardware 
 Hardware based authentication would include the following:
 * [U2F][u2f] Keys - Often something like a [security token][token] such as [Yubico][yubico]. 
