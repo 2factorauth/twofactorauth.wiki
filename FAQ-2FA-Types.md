@@ -4,6 +4,7 @@ Please keep in mind that many methods of 2FA can fit into multiple types.
 ### Hardware 
 Hardware based authentication would include the following:
 * [U2F][u2f] Keys - Often something like a [security token][token] such as [Yubico][yubico]. 
+* [TAN generators][tan-gen] - Usually in combination with a bank card.
 ### Software
 Software based authentication would include the following:
 * TOTP - ([RFC-6238][rfc-6238]) Often something like [Google Authenticator][googleauth].
@@ -16,6 +17,7 @@ SMS Text Message based authentication.
 Phone call based authentication. (This is not for apps purely on a phone, like [Google Authenticator][googleauth]. Those should be under `Software`.)
 
 [u2f]: https://en.wikipedia.org/wiki/Universal_2nd_Factor
+[tan-gen]: https://en.wikipedia.org/wiki/Transaction_authentication_number#TAN_generators
 [token]: https://en.wikipedia.org/wiki/Security_token
 [googleauth]: https://en.wikipedia.org/wiki/Google_Authenticator
 [authy]: https://www.authy.com
