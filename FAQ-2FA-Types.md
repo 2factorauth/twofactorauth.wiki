@@ -3,8 +3,11 @@ Here are all the 2FA types with a small description of every one of them.
 Please keep in mind that many methods of 2FA can fit into multiple types.
 ### Hardware 
 Hardware based authentication would include the following:
-* [U2F][u2f] Keys - Often something like a [security token][token] such as [Yubico][yubico]. 
+* [U2F][u2f] Keys - Often something like a [security token][token] such as a [Yubikey][yubico]. 
 * [TAN generators][tan-gen] - Usually in combination with a bank card.
+* Paper OTP cards
+* [Yubikeys][yubico] - Non U2F Yubikeys
+* Other [physical OTP devices](https://en.wikipedia.org/wiki/Multi-factor_authentication#Disconnected_tokens)
 ### Software
 Software based authentication would include the following:
 * TOTP - ([RFC-6238][rfc-6238]) Often something like [Google Authenticator][googleauth].
