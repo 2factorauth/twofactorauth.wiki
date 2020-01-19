@@ -16,7 +16,6 @@ Great! Here's a guide on how to do that.
           - sms (If SMS authentication is available)
           - email (If electronic mail authentication is available)
           - phone (If phone call based authentication is available)
-          - software (If software based authentication is available)
           - hardware (If hardware authentication is available)
           - proprietary (If software based 2FA that requires a special app to use)
           - totp (If RFC 6238 time-based one-time password software 2FA)
