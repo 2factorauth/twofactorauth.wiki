@@ -1,1 +1,1 @@
-TwoFactorAuth.org was made with tea by [Josh Davis](http://joshldavis.com) and love from some awesome [Contributors](https://github.com/2factorauth/twofactorauth/graphs/contributors).
+TwoFactorAuth.org was made with tea by [Josh Davis](https://joshldavis.com) and love from some awesome [Contributors](https://github.com/2factorauth/twofactorauth/graphs/contributors).
