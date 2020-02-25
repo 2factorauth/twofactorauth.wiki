@@ -1,4 +1,4 @@
-## 2FA Types
+## How to choose the correct type of 2FA
 Here are all the 2FA types with a small description of every one of them.  
 Please keep in mind that many methods of 2FA can fit into multiple types.
 ### Hardware 
