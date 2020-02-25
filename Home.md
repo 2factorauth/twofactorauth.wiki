@@ -13,7 +13,7 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 
 [[How to choose the correct type of 2FA|FAQ 2FA Types]]
 
-[[My Pull Request was merged, but it's not showing up on the site|FAQ Merge]]
+[[The life of a commit to twofactorauth|FAQ Merge]]
 
 [[Issue/Pull Request Custom Labels and Pull Request Review Statuses|FAQ Labels]]
 
