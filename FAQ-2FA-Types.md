@@ -1,23 +1,34 @@
 ## How to choose the correct type of 2FA
 Here are all the 2FA types with a small description of every one of them.  
 Please keep in mind that many methods of 2FA can fit into multiple types.
-### Hardware 
+
+### `u2f`
+This includes [U2F][u2f] keys, often something like a [security token][token] such as a [Yubikey][yubico].
+
+### `hardware`
 Hardware based authentication would include the following:
-* [U2F][u2f] Keys - Often something like a [security token][token] such as a [Yubikey][yubico]. 
+* [Yubikeys][yubico] - _Non-U2F_ Yubikeys
 * [TAN generators][tan-gen] - Usually in combination with a bank card.
 * Paper OTP cards
-* [Yubikeys][yubico] - Non U2F Yubikeys
 * Other [physical OTP devices](https://en.wikipedia.org/wiki/Multi-factor_authentication#Disconnected_tokens)
-### Software
-Software based authentication would include the following:
-* TOTP - ([RFC-6238][rfc-6238]) Often something like [Google Authenticator][googleauth].
-* Proprietary - Often something like [Authy][authy] or a mobile app like [Zoho OneAuth][zoho].
-### Email
+
+### `totp`
+This means _time-based one-time passwords_ (according to [RFC-6238][rfc-6238]), often indicated by support for [Google Authenticator][googleauth].
+
+### `proprietary`
+Software based authentication other than `totp` would include the following:
+* Authenticator apps like [Authy][authy] or [Zoho OneAuth][zoho] that use their own protocol.
+* Smartphone apps that offer verification by confirming a popup prompt.
+
+### `email`
 Electronic mail based authentication. 
-### SMS
+
+### `sms`
 SMS Text Message based authentication.
-### Phone
-Phone call based authentication. (This is not for apps purely on a phone, like [Google Authenticator][googleauth]. Those should be under `Software`.)
+
+### `phone`
+Phone call based authentication, e.g. by reading a one-time password or by responding via the phone keypad.  
+Please note: This is not for apps purely on a phone. Those should be under `totp` or `proprietary`.
 
 [u2f]: https://en.wikipedia.org/wiki/Universal_2nd_Factor
 [tan-gen]: https://en.wikipedia.org/wiki/Transaction_authentication_number#TAN_generators
