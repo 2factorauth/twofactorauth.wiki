@@ -11,7 +11,7 @@ Great! Here's a guide on how to do that.
     [...]
       - name: <site name>
       - url: <site link>
-      - img: <site name .png> (We'll go back to this later)
+      - img: <site name>.png (We'll go back to this later)
       - tfa:
           - sms (If SMS authentication is available)
           - email (If electronic mail authentication is available)
