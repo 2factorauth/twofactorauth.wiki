@@ -15,7 +15,7 @@ If you think this site does then go ahead and follow these instructions:
       - twitter: <site's twitter handle> (Only if available)
       - facebook: <site's facebook username> (Only if available)
       - email_address: <site's support email address> (Only if available and monitored)
-      - img: <site name .png> (We'll go back to this later)
+      - img: <site name>.png (We'll go back to this later)
       - lang: <ISO 639-1 language code> (Only for non-English websites)
       - status: <status link> (Only if available)
     
