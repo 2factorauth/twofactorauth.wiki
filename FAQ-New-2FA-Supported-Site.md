@@ -10,17 +10,17 @@ Great! Here's a guide on how to do that.
     websites:
     [...]
       - name: <site name>
-      - url: <site link>
-      - img: <site name>.png (We'll go back to this later)
-      - tfa:
+        url: <site link>
+        img: <site name>.png (We'll go back to this later)
+        tfa:
           - sms (If SMS authentication is available)
           - email (If electronic mail authentication is available)
           - phone (If phone call based authentication is available)
-          - hardware (If hardware authentication is available)
-          - proprietary (If software based 2FA that requires a special app to use)
+          - hardware (If hardware authentication other than U2F is available)
+          - proprietary (If software based 2FA that requires a special app to use, i.e. not TOTP)
           - totp (If RFC 6238 time-based one-time password software 2FA)
           - u2f (If u2f is supported)
-      - doc: <link to site TFA documentation>
+        doc: <link to site TFA documentation>
     
     [...]
     ```
@@ -28,7 +28,7 @@ Great! Here's a guide on how to do that.
     
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
 
-    - For sites that support 2FA, the `twitter`, `facebook`, `email_address`, `status` and `lang` entries must be removed.
+    - For sites that support 2FA, the `twitter`, `facebook`, `email_address` and `lang` entries must be removed.
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
