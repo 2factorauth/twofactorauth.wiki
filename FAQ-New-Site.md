@@ -11,19 +11,16 @@ If you think this site does then go ahead and follow these instructions:
     websites:
     [...]
       - name: <site name>
-      - url: <site link>
-      - twitter: <site's twitter handle> (Only if available)
-      - facebook: <site's facebook username> (Only if available)
-      - email_address: <site's support email address> (Only if available and monitored)
-      - img: <site name>.png (We'll go back to this later)
-      - lang: <ISO 639-1 language code> (Only for non-English websites)
-      - status: <status link> (Only if available)
+        url: <site link>
+        img: <site name>.png (We'll go back to this later)
+        twitter: <site's twitter handle> (Only if available)
+        facebook: <site's facebook username> (Only if available)
+        email_address: <site's support email address> (Only if available and monitored)
+        lang: <ISO 639-1 language code> (Only for non-English websites)
     
     [...]
     ```
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
-    
-    - If the site currently doesn't support but they are actively working on implementing 2FA then add a `status` link as shown above. It could look something like this: `status: https://twitter.com/userify/status/574247002482978816`
     
     - If the site is only used for non-English websites, then the `lang` field should be lowercase [ISO 639-1] codes. This will change the language used for `twitter` and `facebook` messages only.  It would look like this for Spanish: `lang: es`
 
