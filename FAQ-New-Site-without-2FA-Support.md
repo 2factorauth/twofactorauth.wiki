@@ -17,12 +17,20 @@ If you think this site does then go ahead and follow these instructions:
         facebook: <site's facebook username> (Only if available)
         email_address: <site's support email address> (Only if available and monitored)
         lang: <ISO 639-1 language code> (Only for non-English websites)
+        regions:
+          - <region1>
+          - <region2>
+          - <regionN>
     
     [...]
     ```
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
     
     - If the site is only used for non-English websites, then the `lang` field should be lowercase [ISO 639-1] codes. This will change the language used for `twitter` and `facebook` messages only.  It would look like this for Spanish: `lang: es`
+
+    - The `regions` block is optional and may contain country codes according to ISO 3166-2 which specify the
+      primary target market(s) for the website. If there is no `regions` tag, the website is considered to be
+      available internationally.
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a bigger image.  

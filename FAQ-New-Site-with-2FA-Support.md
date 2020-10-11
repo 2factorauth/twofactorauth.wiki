@@ -21,6 +21,10 @@ Great! Here's a guide on how to do that.
           - totp (If RFC 6238 time-based one-time password software 2FA)
           - u2f (If u2f is supported)
         doc: <link to site TFA documentation>
+        regions:
+          - <region1>
+          - <region2>
+          - <regionN>
     
     [...]
     ```
@@ -29,6 +33,10 @@ Great! Here's a guide on how to do that.
     - If the site supports HTTPS, be sure to use it in their URL, not just HTTP.
 
     - For sites that support 2FA, the `twitter`, `facebook`, `email_address` and `lang` entries must be removed.
+
+    - The `regions` block is optional and may contain country codes according to ISO 3166-2 which specify the
+      primary target market(s) for the website. If there is no `regions` tag, the website is considered to be
+      available internationally.
 
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
