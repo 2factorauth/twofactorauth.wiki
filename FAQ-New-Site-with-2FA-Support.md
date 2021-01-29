@@ -41,7 +41,7 @@ Great! Here's a guide on how to do that.
 4. Now choose an appropriate logo for the site.
 Logos are obligatory and should be __EXACTLY__ 32 x 32 pixels. If you can't find any with those dimensions then we recommend you downscale a larger image.  
 Make sure it is in PNG format and run it through an optimizer like [TinyPNG][tinypng]. File size must be smaller than 2.5 kB.  
-When you're done, put the image in `_img/<category>/` under `<site name>.png`. Make sure it's the same name as defined in the .yml earlier!  
+When you're done, put the image in `img/<category>/` under `<site name>.png`. Make sure it's the same name as defined in the .yml earlier!  
 
 5. Use a git client to upload your changes to your fork.
 For Windows and Mac, we recommend [GitHub for Desktop][githubdesktop]. If you're using Linux (Debian/Ubuntu) then take a look at [this tutorial][linuxtutorial].
