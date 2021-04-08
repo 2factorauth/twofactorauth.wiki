@@ -1,6 +1,6 @@
 Welcome to the twofactorauth wiki!
 
-Adding a website to [twofactorauth.org][website] is **easy**! All you need to do is edit a few lines of text and create a [pull request][pr].
+Adding a website to [2fa.directory][website] is **easy**! All you need to do is edit a few lines of text and create a [pull request][pr].
 
 Here we'll answer questions about contributing to twofactorauth. We also encourage you to read the [CONTRIBUTING.md][contributing]. 
 
@@ -17,6 +17,6 @@ Here we'll answer questions about contributing to twofactorauth. We also encoura
 
 [[Issue/Pull Request Custom Labels and Pull Request Review Statuses|FAQ Labels]]
 
-[website]: https://twofactorauth.org
+[website]: https://2fa.directory
 [pr]: https://help.github.com/articles/creating-a-pull-request/
 [contributing]: https://github.com/2factorauth/twofactorauth/blob/master/CONTRIBUTING.md
