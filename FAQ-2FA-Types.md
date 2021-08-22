@@ -5,7 +5,7 @@ Please keep in mind that many methods of 2FA can fit into multiple types.
 ### `u2f`
 This includes [U2F][u2f] keys, often something like a [security token][token] such as a [Yubikey][yubico].
 
-### `hardware`
+### `custom-hardware`
 Hardware based authentication would include the following:
 * [Yubikeys][yubico] - _Non-U2F_ Yubikeys
 * [TAN generators][tan-gen] - Usually in combination with a bank card.
@@ -15,7 +15,7 @@ Hardware based authentication would include the following:
 ### `totp`
 This means _time-based one-time passwords_ (according to [RFC-6238][rfc-6238]), often indicated by support for [Google Authenticator][googleauth].
 
-### `proprietary`
+### `custom-software`
 Software based authentication other than `totp` would include the following:
 * Authenticator apps like [Authy][authy] or [Zoho OneAuth][zoho] that use their own protocol.
 * Smartphone apps that offer verification by confirming a popup prompt.
@@ -26,7 +26,7 @@ Electronic mail based authentication.
 ### `sms`
 SMS Text Message based authentication.
 
-### `phone`
+### `call`
 Phone call based authentication, e.g. by reading a one-time password or by responding via the phone keypad.  
 Please note: This is not for apps purely on a phone. Those should be under `totp` or `proprietary`.
 
