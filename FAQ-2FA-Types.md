@@ -27,8 +27,7 @@ Electronic mail based authentication.
 SMS Text Message based authentication.
 
 ### `call`
-Phone call based authentication, e.g. by reading a one-time password or by responding via the phone keypad.  
-Please note: This is not for apps purely on a phone. Those should be under `totp` or `proprietary`.
+Phone call based authentication, e.g. by reading a one-time password or by responding via the phone keypad.
 
 [u2f]: https://en.wikipedia.org/wiki/Universal_2nd_Factor
 [tan-gen]: https://en.wikipedia.org/wiki/Transaction_authentication_number#TAN_generators
