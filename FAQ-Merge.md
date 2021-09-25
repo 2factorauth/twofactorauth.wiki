@@ -9,6 +9,6 @@ These are the different steps for sites added to our list:
 5. The new `master` branch automatically gets deployed to the public website.
 6. Your site is added! :smiley: 
 
-_Twofactorauth is run by [volunteers][core] who do this in their spare time. Please have patience with this process._
+_twofactorauth is run by [volunteers][core] who do this in their spare time. Please have patience with this process._
 
 [core]: https://github.com/orgs/2factorauth/people
