@@ -10,7 +10,7 @@ Here's a list of pull request review statuses and how we use them:
 | _Changes requested_ | Used when a PR is pending changes suggested by a maintainer. |
 | _Approved_ | Used when a maintainer has looked over the PR, and it's ready for another maintainer to merge. |
 
-Pull requests require approvals by 2 maintainers before they can be merged.
+Pull requests require approval by a maintainer before they can be merged.
 
 The list of custom labels and how we use them is explained on the [twofactorauth labels](https://github.com/2factorauth/twofactorauth/labels) page.
 
