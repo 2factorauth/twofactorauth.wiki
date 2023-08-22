@@ -1,4 +1,3 @@
-## Caching on 2fa.directory
 
 As the [2FA Directory](https://2fa.directory) contains a lot of logos, we use edge server caching and client-side caching so that your browser spends less time loading.
 
