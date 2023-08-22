@@ -1,1 +1,1 @@
-2fa.directory was made by [2FactorAuth](https://github.com/2factorauth) and love from some awesome [Contributors](https://github.com/2factorauth/twofactorauth/graphs/contributors).
+2fa.directory is made by [2factorauth](https://github.com/2factorauth) and love from some awesome [Contributors](https://github.com/2factorauth/twofactorauth/graphs/contributors) :heart:
